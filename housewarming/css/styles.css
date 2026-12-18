@@ -251,6 +251,12 @@ a {
   line-height: 1.15;
 }
 
+.time-pm {
+  margin: 0.04rem 0 0;
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
 .cta-wrap {
   text-align: center;
 }
